@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated pipeline artifacts
+data/demo/
+outputs/
+figures/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
